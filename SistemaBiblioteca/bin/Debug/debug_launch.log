@@ -1,0 +1,7 @@
+Main iniciado a las 27/7/2026 15:03:31
+Llamando a EnableVisualStyles
+Instanciando FrmLogin...
+Entrando al constructor FrmLogin()
+InitializeComponent() completado con exito en FrmLogin
+Llamando a Application.Run(login)...
+Application.Run finalizado normalmente.

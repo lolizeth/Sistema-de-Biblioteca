@@ -1,0 +1,268 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmmultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmmultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|c:\\users\\usuario\\onedrive\\documentos\\repositorio\\sistemabiblioteca_\\sistemabiblioteca\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmdevoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmdevoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmdevoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmdevoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmmultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmmultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D711B8-4B2E-4F81-9C3E-1234567890AB}|SistemaBiblioteca.csproj|solutionrelative:frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Tareas\\SistemaBiblioteca\\SistemaBiblioteca_Final\\SistemaBiblioteca\\FrmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\Tareas\\SistemaBiblioteca\\SistemaBiblioteca_Final\\SistemaBiblioteca\\FrmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:10.786Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmDevoluciones.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmDevoluciones.cs",
+              "RelativeDocumentMoniker": "FrmDevoluciones.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmDevoluciones.cs",
+              "RelativeToolTip": "FrmDevoluciones.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvx0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T04:16:14.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmMultas.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmMultas.cs",
+              "RelativeDocumentMoniker": "FrmMultas.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmMultas.cs",
+              "RelativeToolTip": "FrmMultas.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwD8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T04:01:26.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmReportes.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "FrmReportes.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmReportes.cs",
+              "RelativeToolTip": "FrmReportes.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T03:58:01.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLogin.cs",
+              "RelativeToolTip": "FrmLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T22:01:54.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\Conexion.cs",
+              "RelativeDocumentMoniker": "Conexion.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\Conexion.cs",
+              "RelativeToolTip": "Conexion.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:59:49.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmCategorias.cs",
+              "RelativeDocumentMoniker": "FrmCategorias.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmCategorias.cs",
+              "RelativeToolTip": "FrmCategorias.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:59:18.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCategorias.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmCategorias.cs",
+              "RelativeDocumentMoniker": "FrmCategorias.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmCategorias.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmCategorias.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:27.221Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmDevoluciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmDevoluciones.cs",
+              "RelativeDocumentMoniker": "FrmDevoluciones.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Tareas\\SistemaBiblioteca\\SistemaBiblioteca_Final\\SistemaBiblioteca\\FrmDevoluciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\Tareas\\SistemaBiblioteca\\SistemaBiblioteca_Final\\SistemaBiblioteca\\FrmDevoluciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:25.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmLibros.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLibros.cs",
+              "RelativeDocumentMoniker": "FrmLibros.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLibros.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmLibros.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:22.493Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:19.583Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMultas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmMultas.cs",
+              "RelativeDocumentMoniker": "FrmMultas.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmMultas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmMultas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:17.66Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmReportes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "FrmReportes.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmReportes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmReportes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:04.002Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmUsuarios.cs",
+              "RelativeDocumentMoniker": "FrmUsuarios.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Repositorio\\SistemaBiblioteca_\\SistemaBiblioteca\\FrmUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T21:58:00.964Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
