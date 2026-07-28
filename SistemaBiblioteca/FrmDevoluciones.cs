@@ -17,7 +17,7 @@ namespace SistemaBiblioteca
         }
 
         private Dictionary<string, InfoPrestamo> prestamosMap = new Dictionary<string, InfoPrestamo>();
-        private const decimal TARIFA_MULTA_DIARIA = 10.00m; 
+        private const decimal TARIFA_MULTA_DIARIA = 10.00m; // L. 10.00 lempiras por día de retraso
 
         public FrmDevoluciones()
         {

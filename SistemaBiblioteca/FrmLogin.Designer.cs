@@ -28,9 +28,10 @@ namespace SistemaBiblioteca
             // 
             // lblTitulo
             // 
+            this.lblTitulo.BackColor = System.Drawing.Color.Transparent;
             this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitulo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(144)))), ((int)(((byte)(255)))));
-            this.lblTitulo.Location = new System.Drawing.Point(38, 24);
+            this.lblTitulo.Location = new System.Drawing.Point(49, 21);
             this.lblTitulo.Margin = new System.Windows.Forms.Padding(2);
             this.lblTitulo.Name = "lblTitulo";
             this.lblTitulo.Size = new System.Drawing.Size(262, 32);
@@ -40,8 +41,9 @@ namespace SistemaBiblioteca
             // 
             // lblSubtitulo
             // 
+            this.lblSubtitulo.BackColor = System.Drawing.Color.Transparent;
             this.lblSubtitulo.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblSubtitulo.ForeColor = System.Drawing.Color.Gray;
+            this.lblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
             this.lblSubtitulo.Location = new System.Drawing.Point(38, 57);
             this.lblSubtitulo.Margin = new System.Windows.Forms.Padding(2);
             this.lblSubtitulo.Name = "lblSubtitulo";
@@ -98,8 +100,9 @@ namespace SistemaBiblioteca
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(378, 297);
+            this.BackColor = System.Drawing.Color.LightGray;
+            this.BackgroundImage = global::SistemaBiblioteca.Properties.Resources.Gemini_Generated_Image_k3p12rk3p12rk3p1;
+            this.ClientSize = new System.Drawing.Size(397, 353);
             this.Controls.Add(this.btnSalir);
             this.Controls.Add(this.btnIngresar);
             this.Controls.Add(this.txtPassword);

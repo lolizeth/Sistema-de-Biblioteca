@@ -17,7 +17,6 @@ namespace SistemaBiblioteca
 
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmLibros));
             this.lblTituloHeader = new AntdUI.Label();
             this.lblId = new AntdUI.Label();
             this.txtId = new AntdUI.Input();
@@ -177,7 +176,7 @@ namespace SistemaBiblioteca
             this.cmbCategoria.Location = new System.Drawing.Point(15, 106);
             this.cmbCategoria.Margin = new System.Windows.Forms.Padding(2);
             this.cmbCategoria.Name = "cmbCategoria";
-            this.cmbCategoria.Size = new System.Drawing.Size(136, 28);
+            this.cmbCategoria.Size = new System.Drawing.Size(136, 25);
             this.cmbCategoria.TabIndex = 12;
             // 
             // lblEditorial
@@ -230,7 +229,7 @@ namespace SistemaBiblioteca
             // 
             // txtStock
             // 
-            this.txtStock.Location = new System.Drawing.Point(349, 8);
+            this.txtStock.Location = new System.Drawing.Point(0, 0);
             this.txtStock.Name = "txtStock";
             this.txtStock.PlaceholderText = "Cantidad";
             this.txtStock.Size = new System.Drawing.Size(118, 28);
@@ -367,7 +366,6 @@ namespace SistemaBiblioteca
             this.Controls.Add(this.txtId);
             this.Controls.Add(this.lblId);
             this.Controls.Add(this.lblTituloHeader);
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FrmLibros";
             this.Text = "Gestión de Libros";

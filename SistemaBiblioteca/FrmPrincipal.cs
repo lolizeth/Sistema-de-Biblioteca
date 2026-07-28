@@ -37,7 +37,6 @@ namespace SistemaBiblioteca
             {
                 formularioActivo.Close();
             }
-
             formularioActivo = formularioHijo;
             formularioHijo.TopLevel = false;
             formularioHijo.FormBorderStyle = FormBorderStyle.None;
@@ -46,6 +45,7 @@ namespace SistemaBiblioteca
             pnlContenedor.Tag = formularioHijo;
             formularioHijo.BringToFront();
             formularioHijo.Show();
+
         }
 
         private void btnCategorias_Click(object sender, EventArgs e)
